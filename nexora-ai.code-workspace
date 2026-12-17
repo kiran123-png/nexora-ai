@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "NEXORA AI (Root)",
+      "path": "."
+    },
+    {
+      "name": "Backend (Django)",
+      "path": "./backend"
+    },
+    {
+      "name": "Frontend (React)",
+      "path": "./frontend"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "[python]": {
+      "editor.tabSize": 4
+    }
+  }
+}
